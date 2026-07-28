@@ -1,0 +1,9 @@
+:root {
+    --cy-radius-none: 0;
+
+    --cy-radius-sm: .375rem;
+    --cy-radius-md: .5rem;
+    --cy-radius-lg: .75rem;
+    --cy-radius-xl: 1rem;
+    --cy-radius-full: 9999px;
+}

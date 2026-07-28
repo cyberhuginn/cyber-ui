@@ -1,0 +1,33 @@
+:root {
+    /* Brand */
+    --cy-primary: #111827;
+    --cy-primary-hover: #1f2937;
+    --cy-primary-active: #030712;
+
+    /* Semantic */
+    --cy-success: #16a34a;
+    --cy-warning: #d97706;
+    --cy-danger: #dc2626;
+    --cy-info: #2563eb;
+
+    /* Background */
+    --cy-bg: #ffffff;
+    --cy-surface: #f8fafc;
+    --cy-surface-alt: #f1f5f9;
+
+    /* Text */
+    --cy-text: #0f172a;
+    --cy-text-muted: #64748b;
+    --cy-text-inverse: #ffffff;
+
+    /* Border */
+    --cy-border: #e2e8f0;
+    --cy-border-strong: #cbd5e1;
+
+    /* States */
+    --cy-disabled: #94a3b8;
+    --cy-overlay: rgba(15, 23, 42, .55);
+
+    /* Focus */
+    --cy-focus: #3b82f6;
+}

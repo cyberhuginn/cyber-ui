@@ -1,0 +1,95 @@
+# ======================
+# Node / NPM
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Package lock (اختیاری)
+# package-lock.json
+# yarn.lock
+
+
+# ======================
+# Build output
+# ======================
+dist/
+build/
+out/
+
+
+# ======================
+# Development
+# ======================
+.env
+.env.*
+!.env.example
+
+.cache/
+.parcel-cache/
+.vite/
+
+
+# ======================
+# Editors
+# ======================
+.vscode/
+.idea/
+
+*.swp
+*.swo
+*~
+
+.DS_Store
+
+
+# ======================
+# Testing / Coverage
+# ======================
+coverage/
+.nyc_output/
+
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+
+# ======================
+# Temporary files
+# ======================
+tmp/
+temp/
+*.tmp
+
+
+# ======================
+# OS files
+# ======================
+Thumbs.db
+
+
+# ======================
+# Documentation tools
+# ======================
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+
+
+# ======================
+# Generated files
+# ======================
+*.min.css
+*.min.js
+
+
+# ======================
+# Local packages
+# ======================
+*.tgz
+
+.idea
